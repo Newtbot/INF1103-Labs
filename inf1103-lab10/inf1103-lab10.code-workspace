@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "inf1103-lab10",
+			"path": "."
+		},
+		{
+			"name": "src",
+			"path": "../inf1103-lab9/src"
+		}
+	],
+	"settings": {}
+}
